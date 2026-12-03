@@ -213,6 +213,13 @@
   ],
   "livestreams": [
     {
+      "id": "0hg67AGA8ko",
+      "title": "Whiteboard and AI",
+      "url": "https://www.youtube.com/watch?v=0hg67AGA8ko",
+      "thumbnail": "https://i.ytimg.com/vi/0hg67AGA8ko/hqdefault.jpg",
+      "duration": "44:15"
+    },
+    {
       "id": "wKrGcdpHLRw",
       "title": "Talking about my new editor and AI",
       "url": "https://www.youtube.com/watch?v=wKrGcdpHLRw",
@@ -344,13 +351,6 @@
       "url": "https://www.youtube.com/watch?v=VFNLf474cAo",
       "thumbnail": "https://i.ytimg.com/vi/VFNLf474cAo/hqdefault.jpg",
       "duration": "40:48"
-    },
-    {
-      "id": "uH6rCrTJsbc",
-      "title": "Discussing Cache Management",
-      "url": "https://www.youtube.com/watch?v=uH6rCrTJsbc",
-      "thumbnail": "https://i.ytimg.com/vi/uH6rCrTJsbc/hqdefault.jpg",
-      "duration": "45:21"
     }
   ]
 }
